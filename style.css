@@ -1,0 +1,11 @@
+@font-face{font-family:D;src:url(disp800.woff2);font-weight:800}@font-face{font-family:D;src:url(disp800x.woff2);font-weight:800;unicode-range:U+100-24F}
+@font-face{font-family:T;src:url(text400.woff2)}@font-face{font-family:T;src:url(text700.woff2);font-weight:700}
+:root{--bg:#181b25;--tief:#10121a;--ink:#f1f3f8;--leise:#bcbfcd;--rosa:#90a8e0;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px;scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 T,system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:D,system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em}h1{font-size:clamp(34px,5.2vw,58px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:21px;line-height:1.25}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%;height:auto}.w{max-width:1180px;margin:auto;padding-inline:22px}:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:8px}
+header{position:sticky;top:0;z-index:5;background:var(--bg)}header .w{display:flex;align-items:center;gap:8px 26px;min-height:68px;flex-wrap:wrap}.marke{display:flex;align-items:center;gap:11px;font:800 22px D,sans-serif;text-decoration:none;margin-inline-end:auto}.marke img{width:40px;height:40px;border-radius:10px}nav{display:flex;gap:4px 22px}nav a{text-decoration:none;color:var(--leise);padding:11px 0}nav a:hover,nav a[aria-current]{color:#fff}nav a[aria-current]{box-shadow:inset 0 -3px var(--rosa)}
+footer{background:var(--tief);padding:44px 0;color:var(--leise)}footer .w{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between}footer nav{flex-wrap:wrap}
+.text{max-width:760px;padding-block:56px 84px}.text h1{font-size:clamp(32px,4.4vw,46px);margin-bottom:20px}.text h2{font-size:25px;margin:42px 0 10px}.text h3{margin:26px 0 6px;font-size:19px}.text p,.text ul,.text ol{margin:0 0 14px;color:#d9dce6}.text ul,.text ol{padding-inline-start:22px}.text li{margin-bottom:7px}.stand{color:var(--leise)!important}
+@media(max-width:560px){header .w{padding-block:10px 2px}nav{gap:4px 18px}header nav{width:100%}.marke{font-size:20px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
